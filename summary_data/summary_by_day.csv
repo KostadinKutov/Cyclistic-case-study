@@ -1,0 +1,15 @@
+﻿member_casual,day_of_week_num,day_of_week_name,rides,avg_ride_length,median_ride_length
+Casual,1,Sunday,330886,22.15,13.20
+Member,1,Sunday,382175,13.18,9.07
+Casual,2,Monday,227736,18.98,10.94
+Member,2,Monday,502652,11.55,8.25
+Casual,3,Tuesday,225112,16.98,10.13
+Member,3,Tuesday,562933,11.63,8.48
+Casual,4,Wednesday,221096,15.76,9.80
+Member,4,Wednesday,550021,11.43,8.41
+Casual,5,Thursday,257518,16.81,10.16
+Member,5,Thursday,575857,11.51,8.46
+Casual,6,Friday,319282,18.83,11.29
+Member,6,Friday,528859,11.91,8.48
+Casual,7,Saturday,413144,21.47,13.12
+Member,7,Saturday,450056,13.01,9.21

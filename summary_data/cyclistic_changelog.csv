@@ -1,0 +1,7 @@
+﻿Step,Rows Removed,% of Raw,Rows Remaining
+Raw data (12 files combined),0,0,5552994
+Duplicate ride_ids,0,0,5552994
+Rides not starting in 2025,53,0,5552941
+Ride length <= 0 min,29,0,5552912
+Ride length >= 24 hours,5585,0.1,5547327
+TOTAL REMOVED,5667,0.1,5547327
