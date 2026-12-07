@@ -1,13 +1,12 @@
-# Cyclistic Bike-Share Case Study (Excel)
+# Cyclistic Bike-Share Case Study: How Do Annual Members And Casual Riders Use Bikes Differently?
 
-**Google Data Analytics Professional Certificate – Capstone Project**
-
-**Tools:** Microsoft Excel, Power Query, Power Pivot (Data Model), DAX
-
-This project was done entirely in Excel. A full year of ride data (5.5 million rows) is far more than an Excel worksheet can hold, so I combined and cleaned the data in Power Query and analyzed it in the Data Model with DAX measures and PivotCharts.
+*Google Data Analytics Professional Certificate Capstone Project &middot; Tools: Excel (Power Query, Data Model, PivotTables, DAX measures) &middot; Data: 5.5 million rows from 2025*
 
 ---
 
+## Summary
+
+Business question: How do 
 ## 1. Ask
 
 **Scenario:** Cyclistic is a fictional bike-share company in Chicago that offers single-ride passes, full-day passes and annual memberships. Cyclistic's finance team has found that annual members are more profitable than casual riders, so Lily Moreno, the Director of Marketing, wants to convert casual riders into members.
@@ -44,7 +43,7 @@ This project was done entirely in Excel. A full year of ride data (5.5 million r
 
 ## 3. Process
 
-**Tools:** Excel with Power Query. The combined data has 5,552,994 rows, well over Excel's worksheet limit. I loaded all 12 files to Power Query (**Get Data → From Folder**), cleaned them and loaded the result to the Data Model (**Close & Load to → Only Create Connection → Add this data to the Data Model**) because it can't fit on a sheet.
+**Tools:** Excel with Power Query. The combined data has 5,552,994 rows, well over Excel's worksheet limit. I loaded all 12 files to Power Query (**Get Data → From Folder**), cleaned them and loaded the result to the Data Model (**Close & Load to → Only Create Connection → Add this data to the Data Model**).
 
 **Cleaning Steps**
 
@@ -108,10 +107,10 @@ A separate query ([power_query/cleaning_log.m](power_query/cleaning_log.m)) coun
 6. On weekends, both groups have the same riding pattern. Rides build throughout the morning, then peak at 12 PM and stay high until 4 PM.
 7. Casual rides are longest at midday. The median casual ride length rises to 13 minutes between 11 AM and 2 PM. Member median ride length stays steady throughout the day at 7–10 minutes.
 8. Casual rides are much more seasonal.
-   - Casual rides grow 14x from January (24,076) to August (337,246).
-   - Member rides grow only 4x from January (114,506) to August (452,355).
+   - Casual rides grow 14x from January (24,076) to August (337,246), while member rides grow only 4x from January (114,506) to August (452,355).
+   - Most of the growth happens in Spring. Casual rides triple from February (27,709) to March (85,662), while member rides grow 1.7x in the same timeframe.
    - Both groups' ride length is similar during the winter months at about 7 minutes. Casual ride length, however, increases sharply from February (7.2 minutes) to March (10.2 minutes) and peaks in August (12.8 minutes), whereas member ride length is relatively steady throughout the year.
-9. Bike type makes no difference. Both groups use classic and electric bikes in almost the same proportions.
+10. Bike type makes no difference. Both groups use classic and electric bikes in almost the same proportions.
 
 | Rider Type | Classic Bike | Electric Bike |
 |---|---:|---:|
@@ -170,20 +169,18 @@ Casual ride length jumps in March (7.2 → 10.2 min), when leisure riding begins
 
 ## 6. Act
 
-<!-- DRAFT: rewrite this section in your own words -->
-
 **Conclusion:** Members use Cyclistic as transportation: short rides at weekday rush hours, all year round. Casual riders mostly ride for leisure: longer rides on weekends and at midday, concentrated in summer. A group of casual riders also commutes.
 
 **Top three recommendations:**
-1. **Target casual riders who already commute.** Almost 30% of casual weekday rides start between 4 and 7 PM, and early-morning casual rides are as short as member rides. Use in-app messages and dock screens to show these riders how much they would save with an annual membership. (Findings 5 and 7)
-2. **Offer a weekend or leisure membership.** Casual riders are busiest on weekends and at midday. A cheaper weekend plan could be a first step toward the full annual membership. (Findings 3 and 6)
-3. **Time campaigns to the season.** Casual ride length jumps in March and ride counts peak from May to August, then drop from September. Start the campaign in spring, before the peak, so new members get a full summer of riding. (Finding 8)
 
-Bike type isn't worth building the campaign around, since both groups use classic and electric bikes in almost the same proportions (Finding 9).
+1. **Target casual riders who commute**. Almost 30% of casual weekday rides start between 4 and 7 PM. Use in-app messaging, dock screens and social media to advertise how much money these riders can save with an annual membership.
+2. **Run a marketing campaign in spring**. Casual ride counts triple from February to March and continue to grow until they peak in August. A campaign starting in March and running through summer would reach prospective members while casual riding is growing.
+3. **Offer more membership options and annual member-exclusive badges**. Casual riders are most active on weekends and in summer, and their rides are longer and more leisure-focused. A weekend membership or a shorter 3- to 6-month plan could act as a stepping stone towards an annual membership. Adding annual member-exclusive tiered badges for different statistics (total rides and minutes ridden) could appeal to the more leisure-oriented casual riders and incentivize them to become members.
+
+Bike type isn't worth building the campaign around, since both groups use classic and electric bikes in almost the same proportions.
 
 **Next steps:**
-- **Station data:** find where casual riders start and end their rides, for targeted local advertising
-- **Rider IDs:** measure how often individual casual riders ride, to find the frequent riders who would benefit most from a membership
+- **Rider IDs:** measure how often individual casual riders ride, to find the frequent riders who would benefit most from an annual membership
 - **Pricing data:** estimate how much revenue each recommendation could bring in
 
 ## Repository Contents
