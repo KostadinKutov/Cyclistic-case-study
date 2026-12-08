@@ -1,4 +1,4 @@
-# Cyclistic Bike-Share Case Study: How Do Annual Members And Casual Riders Use Bikes Differently?
+# Cyclistic Bike-Share Case Study: How Do Annual Members and Casual Riders Use Bikes Differently?
 
 *Google Data Analytics Professional Certificate Capstone Project &middot; Tools: Excel (Power Query, Data Model, PivotTables, DAX measures) &middot; Data: 5.5 million rows from 2025*
 
@@ -6,7 +6,19 @@
 
 ## Summary
 
-Business question: How do 
+**Business question:** How do annual members and casual riders use Cyclistic bikes differently, and how can those differences guide a digital marketing campaign to convert casual riders into members?
+
+**Key Findings:**
+ - Casual riders took **36% of all 2025 rides** (2.0M of 5.5M), and their median ride length was **11.4 minutes vs. 8.6 for members**.
+ - Casual rides peak on **weekends**, while members ride during **weekday rush hours**.
+ - Almost 30% of all casual weekday rides also start during the **evening rush hour (4 to 7 PM)**.
+ - Casual riding is much more seasonal: it rises **14x from January to August**, compared with **4x** for members.
+
+**Recommendations:**
+ 1. Target commuting casual riders with advertising about how much they could save with an annual membership.
+ 2. Run the marketing campaign in spring, when casual riding is growing.
+ 3. Offer more membership options and exclusive badges for annual members to encourage casual riders to choose an annual membership.
+
 ## 1. Ask
 
 **Scenario:** Cyclistic is a fictional bike-share company in Chicago that offers single-ride passes, full-day passes and annual memberships. Cyclistic's finance team has found that annual members are more profitable than casual riders, so Lily Moreno, the Director of Marketing, wants to convert casual riders into members.
@@ -86,7 +98,7 @@ A separate query ([power_query/cleaning_log.m](power_query/cleaning_log.m)) coun
   Median Ride Length = MEDIAN(Cyclistic_data_2025[ride_length_mins])
   ```
 
-- I focused on the median ride length because a few very long casual rides were pulling the overall average up (average = 19.13 mins vs. median = 11.38 mins).
+- I focused on the median ride length because a few very long casual rides were pulling the overall average up (average = 19.13 min vs. median = 11.38 min).
 
 **Summary Statistics**
 
@@ -95,7 +107,7 @@ A separate query ([power_query/cleaning_log.m](power_query/cleaning_log.m)) coun
 | Member | 3,552,553 | 11.95 | 8.58 | 64.04% |
 | Casual | 1,994,774 | 19.13 | 11.38 | 35.96% |
 
-**Key Findings**
+**Key Findings:**
 
 1. Casual riders took over a third of all rides during 2025 (2.0M), which indicates a large market of potential members.
 2. Casual rides are 3 minutes longer. The median casual ride is 11.4 minutes, compared with 8.6 minutes for member rides.
@@ -108,9 +120,9 @@ A separate query ([power_query/cleaning_log.m](power_query/cleaning_log.m)) coun
 7. Casual rides are longest at midday. The median casual ride length rises to 13 minutes between 11 AM and 2 PM. Member median ride length stays steady throughout the day at 7–10 minutes.
 8. Casual rides are much more seasonal.
    - Casual rides grow 14x from January (24,076) to August (337,246), while member rides grow only 4x from January (114,506) to August (452,355).
-   - Most of the growth happens in Spring. Casual rides triple from February (27,709) to March (85,662), while member rides grow 1.7x in the same timeframe.
+   - Most of the growth happens in spring. Casual rides triple from February (27,709) to March (85,662), while member rides grow 1.7x in the same timeframe.
    - Both groups' ride length is similar during the winter months at about 7 minutes. Casual ride length, however, increases sharply from February (7.2 minutes) to March (10.2 minutes) and peaks in August (12.8 minutes), whereas member ride length is relatively steady throughout the year.
-10. Bike type makes no difference. Both groups use classic and electric bikes in almost the same proportions.
+9. Bike type makes no difference. Both groups use classic and electric bikes in almost the same proportions.
 
 | Rider Type | Classic Bike | Electric Bike |
 |---|---:|---:|
@@ -145,7 +157,7 @@ Per day, casual riders take about 33% fewer rides on weekdays, while members tak
 
 ![Weekend rides by hour](charts/weekend_hour.png)
 
-On weekdays, almost 30% of casual rides start between 4 PM and 7 PM, likely commutes. On weekends, both groups follow the same afternoon curve.
+On weekdays, almost 30% of casual rides start between 4 and 7 PM, likely commutes. On weekends, both groups follow the same afternoon curve.
 
 *Note: the weekday chart aggregates 5 days and the weekend chart 2 days, so their y-axes aren't directly comparable.*
 
@@ -173,11 +185,11 @@ Casual ride length jumps in March (7.2 → 10.2 min), when leisure riding begins
 
 **Top three recommendations:**
 
-1. **Target casual riders who commute**. Almost 30% of casual weekday rides start between 4 and 7 PM. Use in-app messaging, dock screens and social media to advertise how much money these riders can save with an annual membership.
-2. **Run a marketing campaign in spring**. Casual ride counts triple from February to March and continue to grow until they peak in August. A campaign starting in March and running through summer would reach prospective members while casual riding is growing.
-3. **Offer more membership options and annual member-exclusive badges**. Casual riders are most active on weekends and in summer, and their rides are longer and more leisure-focused. A weekend membership or a shorter 3- to 6-month plan could act as a stepping stone towards an annual membership. Adding annual member-exclusive tiered badges for different statistics (total rides and minutes ridden) could appeal to the more leisure-oriented casual riders and incentivize them to become members.
+1. **Target casual riders who commute**. Almost 30% of casual weekday rides start between 4 and 7 PM. Use in-app messaging, dock screens and social media to advertise how much money these riders can save with an annual membership. (Finding 5)
+2. **Run a marketing campaign in spring**. Casual ride counts triple from February to March and continue to grow until they peak in August. A campaign starting in March and running through summer would reach prospective members while casual riding is growing. (Finding 8)
+3. **Offer more membership options and annual member-exclusive badges**. Casual riders are most active on weekends and in summer, and their rides are longer and more leisure-focused. A weekend membership or a shorter 3- to 6-month plan could act as a stepping stone towards an annual membership. Adding annual member-exclusive tiered badges for different statistics (total rides and minutes ridden) could appeal to the more leisure-oriented casual riders and incentivize them to become members. (Findings 3 and 8)
 
-Bike type isn't worth building the campaign around, since both groups use classic and electric bikes in almost the same proportions.
+Bike type isn't worth building the campaign around, since both groups use classic and electric bikes in almost the same proportions. (Finding 9)
 
 **Next steps:**
 - **Rider IDs:** measure how often individual casual riders ride, to find the frequent riders who would benefit most from an annual membership
@@ -186,26 +198,26 @@ Bike type isn't worth building the campaign around, since both groups use classi
 ## Repository Contents
 
 ```
-├── README.md
+├── charts/
+│   ├── day_of_week.png
+│   ├── median_ride_length.png
+│   ├── median_ride_length_hour.png
+│   ├── median_ride_length_month.png
+│   ├── month.png
+│   ├── total_rides_percent.png
+│   ├── weekday_hour.png
+│   └── weekend_hour.png
 ├── power_query/
-│   ├── cleaning_query.m          # Main cleaning and transformation query
-│   └── cleaning_log.m            # Counts rows removed at each cleaning step
+│   ├── cleaning_log.m            
+│   └── cleaning_query.m          
 ├── summary_data/
 │   ├── cyclistic_changelog.csv
-│   ├── summary_overview.csv
 │   ├── summary_by_day.csv
 │   ├── summary_by_hour.csv
 │   ├── summary_by_month.csv
-│   └── summary_median_by_hour.csv
-└── charts/
-    ├── total_rides_percent.png
-    ├── median_ride_length.png
-    ├── day_of_week.png
-    ├── weekday_hour.png
-    ├── weekend_hour.png
-    ├── median_ride_length_hour.png
-    ├── month.png
-    └── median_ride_length_month.png
+│   ├── summary_median_by_hour.csv
+│   └── summary_overview.csv
+└── README.md
 ```
 
 *The raw data files aren't included because of their size. They can be downloaded from the [Divvy trip data page](https://divvy-tripdata.s3.amazonaws.com/index.html).*
