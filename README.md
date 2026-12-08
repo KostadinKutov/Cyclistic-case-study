@@ -10,7 +10,7 @@
  - Casual riders took **36% of all 2025 rides** (2.0M of 5.5M), and their median ride length was **11.4 minutes vs. 8.6 for members**.
  - Casual rides peak on **weekends**, while members ride during **weekday rush hours**.
  - Almost 30% of all casual weekday rides also start during the **evening rush hour (4 to 7 PM)**.
- - Casual riding is much more seasonal: it rises **14x from January to August**, compared with **4x** for members.
+ - Casual riding is much more seasonal: it rises **14 times from January to August**, compared with **4 times** for members.
 
 **Recommendations:**
  1. Target commuting casual riders with advertising about how much they could save with an annual membership.
@@ -117,8 +117,8 @@ A separate query ([power_query/cleaning_log.m](power_query/cleaning_log.m)) coun
 6. On weekends, both groups have the same riding pattern. Rides build throughout the morning, then peak at 12 PM and stay high until 4 PM.
 7. Casual rides are longest at midday. The median casual ride length rises to 13 minutes between 11 AM and 2 PM. Member median ride length stays steady throughout the day at 7–10 minutes.
 8. Casual rides are much more seasonal.
-   - Casual rides grow 14x from January (24,076) to August (337,246), while member rides grow only 4x from January (114,506) to August (452,355).
-   - Most of the growth happens in spring. Casual rides triple from February (27,709) to March (85,662), while member rides grow 1.7x in the same timeframe.
+   - Casual rides grow 14 times from January (24,076) to August (337,246), while member rides grow only 4 times from January (114,506) to August (452,355).
+   - Most of the growth happens in spring. Casual rides triple from February (27,709) to March (85,662), while member rides grow 1.7 times in the same timeframe.
    - Both groups' ride length is similar during the winter months at about 7 minutes. Casual ride length, however, increases sharply from February (7.2 minutes) to March (10.2 minutes) and peaks in August (12.8 minutes), whereas member ride length is relatively steady throughout the year.
 9. Bike type makes no difference. Both groups use classic and electric bikes in almost the same proportions.
 
@@ -135,13 +135,13 @@ All charts were built from PivotTables connected to the Data Model. Casual rider
 
 ![Total rides](charts/total_rides_percent.png)
 
-That's about 2 million casual rides in 2025, the pool of riders the marketing campaign aims to convert.
+The pool of riders the marketing campaign aims to convert is 2 million.
 
 ### Median ride length
 
 ![Median ride length](charts/median_ride_length.png)
 
-That's about 33% longer. Medians are shown because a small number of very long casual rides pull the average up to 19.1 minutes.
+The difference between duration measures at 33%. Medians are shown because a small number of very long casual rides pull the average up to 19.1 minutes.
 
 ### Rides by day of week
 
@@ -169,7 +169,7 @@ Before 9 AM, casual and member rides are almost the same length, suggesting earl
 
 ![Rides by month](charts/month.png)
 
-Casual rides grow 14x from January to August, member rides only 4x.
+Casual rides grow 14 times from January to August, member rides only 4 times.
 
 ### Median ride length by month
 
