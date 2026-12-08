@@ -2,8 +2,6 @@
 
 *Google Data Analytics Professional Certificate Capstone Project &middot; Tools: Excel (Power Query, Data Model, PivotTables, DAX measures) &middot; Data: 5.5 million rows from 2025*
 
----
-
 ## Summary
 
 **Business question:** How do annual members and casual riders use Cyclistic bikes differently, and how can those differences guide a digital marketing campaign to convert casual riders into members?
