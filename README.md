@@ -1,4 +1,4 @@
-# Cyclistic Bike-Share Case Study: How Do Annual Members and Casual Riders Use Bikes Differently?
+# Cyclistic Bike-Share Case Study
 
 *Google Data Analytics Professional Certificate Capstone Project &middot; Tools: Excel (Power Query, Data Model, PivotTables, DAX measures) &middot; Data: 5.5 million rows from 2025*
 
