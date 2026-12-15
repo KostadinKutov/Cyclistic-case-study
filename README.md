@@ -8,7 +8,7 @@
 
 **Key Findings:**
  - Casual riders took **36% of all 2025 rides** (2.0M of 5.5M), and their median ride length was **11.4 minutes vs. 8.6 for members**.
- - Casual rides peak on **weekends**, while members ride during **weekday rush hours**.
+ - Casual rides peak on **weekends**, while member rides peak during **weekday rush hours**.
  - Almost 30% of all casual weekday rides also start during the **evening rush hour (4 to 7 PM)**.
  - Casual riding is much more seasonal: it rises **14 times from January to August**, compared with **4 times** for members.
 
@@ -96,7 +96,7 @@ A separate query ([power_query/cleaning_log.m](power_query/cleaning_log.m)) coun
   Median Ride Length = MEDIAN(Cyclistic_data_2025[ride_length_mins])
   ```
 
-- I focused on the median ride length because a few very long casual rides were pulling the overall average up (average = 19.13 min vs. median = 11.38 min).
+- I focused on the median ride length because a few very long casual rides were pulling the overall casual average up (average = 19.13 min vs. median = 11.38 min).
 
 **Summary Statistics**
 
@@ -109,16 +109,16 @@ A separate query ([power_query/cleaning_log.m](power_query/cleaning_log.m)) coun
 
 1. Casual riders took over a third of all rides during 2025 (2.0M), which indicates a large market of potential members.
 2. Casual rides are 3 minutes longer. The median casual ride is 11.4 minutes, compared with 8.6 minutes for member rides.
-3. Casual riders ride during weekends and members ride during weekdays.
+3. Casual riders are most active on weekends, while members are most active on weekdays.
    - Members' busiest day is Thursday (575,857 rides). Their rides drop by about 23% per day on weekends.
    - Casual riders' busiest days are Saturday (413,144 rides) and Sunday (330,886 rides). Their rides drop by almost 33% per day on weekdays. On weekends, however, they nearly match members.
 4. Members ride during rush hour. On weekdays, member rides peak at 8 AM (227,203) and 5 PM (322,169), indicative of commuting.
-5. Some casual riders also commute. Casual riders have a peak at 5 PM (137,159) on weekdays, and 29.5% of casual weekday rides start between 4 and 7 PM. These riders are an ideal group to convert to members.
-6. On weekends, both groups have the same riding pattern. Rides build throughout the morning, then peak at 12 PM and stay high until 4 PM.
+5. Some casual riders may also commute. Casual riders have a peak at 5 PM (137,159) on weekdays, and 29.5% of casual weekday rides start between 4 and 7 PM, similar to member rides (30.6%). However, only 4.2% of casual rides start at 8 AM, compared with 8.4% for members, which suggest that some of the evening casual rides are for leisure, not for commuting. Casual riders who do commute are an ideal group to convert to members.
+6. On weekends, both groups have the same riding pattern. Rides build throughout the morning, then stay high from 12 PM to 4 PM, with a slight peak at 3 PM.
 7. Casual rides are longest at midday. The median casual ride length rises to 13 minutes between 11 AM and 2 PM. Member median ride length stays steady throughout the day at 7–10 minutes.
 8. Casual rides are much more seasonal.
    - Casual rides grow 14 times from January (24,076) to August (337,246), while member rides grow only 4 times from January (114,506) to August (452,355).
-   - Most of the growth happens in spring. Casual rides triple from February (27,709) to March (85,662), while member rides grow 1.7 times in the same timeframe.
+   - Growth takes off in spring. Casual rides triple from February (27,709) to March (85,662), while member rides grow 1.7 times in the same timeframe.
    - Both groups' ride length is similar during the winter months at about 7 minutes. Casual ride length, however, increases sharply from February (7.2 minutes) to March (10.2 minutes) and peaks in August (12.8 minutes), whereas member ride length is relatively steady throughout the year.
 9. Bike type makes no difference. Both groups use classic and electric bikes in almost the same proportions.
 
@@ -135,13 +135,13 @@ All charts were built from PivotTables connected to the Data Model. Casual rider
 
 ![Total rides](charts/total_rides_percent.png)
 
-The pool of riders the marketing campaign aims to convert is 2 million.
+Casual riders took 2M rides in 2025. Without rider IDs, however, the number of individual riders behind those rides is unknown.
 
 ### Median ride length
 
 ![Median ride length](charts/median_ride_length.png)
 
-The difference between duration measures at 33%. Medians are shown because a small number of very long casual rides pull the average up to 19.1 minutes.
+The median casual ride is 33% longer than the median member ride. Medians are shown because a small number of very long casual rides pull the average up to 19.1 minutes.
 
 ### Rides by day of week
 
@@ -163,7 +163,7 @@ On weekdays, almost 30% of casual rides start between 4 and 7 PM, likely commute
 
 ![Median ride length by hour](charts/median_ride_length_hour.png)
 
-Before 9 AM, casual and member rides are almost the same length, suggesting early casual rides are commutes. From 10 AM to 3 PM casual rides are up to 5 minutes longer, which points to leisure riding.
+Before 9 AM, casual and member rides are almost the same length, which suggest some early casual rides may be commutes. From 10 AM to 3 PM casual rides are up to 5 minutes longer, which points to leisure riding.
 
 ### Rides by month
 
@@ -175,11 +175,11 @@ Casual rides grow 14 times from January to August, member rides only 4 times.
 
 ![Median ride length by month](charts/median_ride_length_month.png)
 
-Casual ride length jumps in March (7.2 → 10.2 min), when leisure riding begins, while member rides grow by only about 3 minutes over the year. In winter, the two groups are almost the same.
+Casual ride length jumps in March (7.2 → 10.2 min), when leisure riding begins, while member ride length grows by only about 3 minutes from January to August. In winter, the two groups are almost the same.
 
 ## 6. Act
 
-**Conclusion:** Members use Cyclistic as transportation: short rides at weekday rush hours, all year round. Casual riders mostly ride for leisure: longer rides on weekends and at midday, concentrated in summer. A group of casual riders also commutes.
+**Conclusion:** Members use Cyclistic as transportation: short rides at weekday rush hours, all year round. Casual riders mostly ride for leisure: longer rides on weekends and at midday, concentrated in summer. Some casual riders may also commute.
 
 **Top three recommendations:**
 
